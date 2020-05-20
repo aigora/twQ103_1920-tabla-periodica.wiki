@@ -1,6 +1,7 @@
    Memoria del trabajo de TABLA PERIÓDICA.
    En este trabajo hemos desarrollado lo que sería el programa de una tabla periódica con múltiples opciones. En primer lugar nos pedirá el nombre del usuario, y a continuación se mostrara un menú con las opciones que puede llevar a cabo el programa: 
 
+0. Salir: esta opción cierra el programa.
 1. Buscar elemento: al elegir esta opción, obtenemos los datos del elemento buscado.
 2. Buscar grupo periódico: al elegir esta opción, obtenemos el grupo periódico buscado.
 3. Buscar periodo: al elegir esta opción, obtenemos el periodo buscado.
@@ -8,7 +9,7 @@
 5. Comparador de elementos: usaremos esta opción para comparar las características de los elementos buscados.
 6. Mostrar tabla periódica: al seleccionar esta opción, nos mostrará la tabla periódica.
 7. Juegos de adivinanza: el usuario al elegir esta opción, tendrá que adivinar un elemento generado por el programa aleatoriamente, guiándose por las pistas dadas respecto al Numero Atómico del Elemento Solución.
-0. Salir: esta opción cierra el programa.
+
 
   Pasaremos a analizar lo que nos pide la consola por pantalla en cada opción.
   El programa comienza con la consola pidiéndonos introducir el nombre de usuario, y a continuación se nos muestra un menú con las opciones citadas anteriormente. 
@@ -35,6 +36,8 @@
   Si escogemos la opción 7, entramos en el juego de adivinar el elemento. El usuario tendrá que adivinar un elemento generado por el programa aleatoriamente, guiándose por las pistas dadas respecto al Numero Atómico del Elemento Solución. Si el número atómico del elemento introducido es menor al número atómico del elemento solución, y viceversa, el programa te lo indicará. Además al finalizar el juego, se te muestra por consola el número de intentos que has necesitado hasta dar con la solución.
   ![](https://github.com/aigora/twQ103_1920-tabla-periodica/blob/master/Im%C3%A1genes/foto8.jpg)
   
+  Si escogemos la opción 0, se sale del programa.
+
 
   Pasaremos a analizar las funciones utilizadas. En este programa hemos utilizado dos opciones muy similares:
 1. funcionGrupos: esta función la hemos usado en el "case 2" del menú, que corresponde a la opción de buscar grupo periódico. En ella, tenemos un menú con distintas opciones cada una de las cuales se corresponde con cada uno de los grupos de la tabla periódica. Estos grupos están guardados en ficheros de tipo .txt, los cuales son leídos, al escogerse la opción deseada.
