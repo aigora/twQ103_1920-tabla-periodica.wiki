@@ -8,7 +8,7 @@
 5. Comparador de elementos: usaremos esta opción para comparar las características de los elementos buscados.
 6. Mostrar tabla periódica: al seleccionar esta opción, nos mostrará la tabla periódica.
 7. Juegos de adivinanza: el usuario al elegir esta opción, tendrá que adivinar un elemento generado por el programa aleatoriamente, guiándose por las pistas dadas respecto al Numero Atómico del Elemento Solución.
-
+0. Salir: esta opción cierra el programa.
 
   Pasaremos a analizar lo que nos pide la consola por pantalla en cada opción.
   El programa comienza con la consola pidiéndonos introducir el nombre de usuario, y a continuación se nos muestra un menú con las opciones citadas anteriormente. 
